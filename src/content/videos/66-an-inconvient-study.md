@@ -4,7 +4,7 @@ platform: YouTube
 attribution: An Inconvenient Study
 attribution-link: https://www.youtube.com/@AnInconvenientStudy
 source-link: https://www.youtube.com/watch?v=mvEuMMAafF8&t=4478s
-video-description: "<p>In 2016, journalist Del Bigtree issued a challenge to the head of infectious disease at one of the most prestigious medical institutions in the world: conduct the most thorough vaxxed vs. unvaxxed study that has ever been done. The expert took up the challenge and ran the study to prove Del wrong. That study never saw the light of day... until now.</p>"
+video-description: '<p>In 2016, journalist Del Bigtree issued a challenge to the head of infectious disease at one of the most prestigious medical institutions in the world: conduct the most thorough vaxxed vs. unvaxxed study that has ever been done. The expert took up the challenge and ran the study to prove Del wrong. That study never saw the light of day... until now.</p>'
 tags:
   - youtube
 video-tags:
